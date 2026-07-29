@@ -1,2 +1,0 @@
-# ai-tg-sydzyaa
-qq
